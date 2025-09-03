@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+}
+
+.emoji-picker-container {
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+      align-items: center;   /* Centers vertically */
+      min-height: 10vh;     /* Example: Occupy full viewport height */
+}
+
+.button-styles{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+}
